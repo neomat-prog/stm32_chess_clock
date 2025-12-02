@@ -1,0 +1,8 @@
+../Core/Src/chess_clock.c:22:6:chess_clock_init	16	static
+../Core/Src/chess_clock.c:40:6:chess_clock_update	24	static
+../Core/Src/chess_clock.c:81:6:chess_clock_display	16	static
+../Core/Src/chess_clock.c:104:6:chess_clock_handle_button1	16	static
+../Core/Src/chess_clock.c:126:6:chess_clock_handle_button2	16	static
+../Core/Src/chess_clock.c:141:6:chess_clock_handle_pause	16	static
+../Core/Src/chess_clock.c:161:13:display_timer	24	static
+../Core/Src/chess_clock.c:180:13:display_player_name	16	static
